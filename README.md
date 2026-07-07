@@ -1,2 +1,2 @@
 # Sudhanshu_calc
-Xalcultator
+Calcultator
